@@ -1,0 +1,21 @@
+\newcommand{\inserttext}[2]{%
+    \chapter{#1}\label{#2}~
+    \input{intros/#2-intro.tex}
+    \setcounter{equation}{0}
+    \section*{Glossed text}
+    \input{texts/#2-glossed.tex}
+}
+
+\newcommand{\textref}[1]{Text~\ref{#1}}%xref command for texts
+
+\newcommand{\eng}{}
+\newcommand{\esp}{}
+\newcommand{\pu}{\textup{Puquina}}
+\newcommand{\ay}{\textup{Aymara}}
+\newcommand{\qu}{\textup{Quechua}}
+\newcommand{\cs}{\textup{Spanish}}
+%\renewcommand{\exfont}{\itshape}
+
+%\counterwithin{exx}{chapter} % reset example numbers per section
+% \newtoggle{autoexewidth}
+\togglefalse{autoexewidth}
